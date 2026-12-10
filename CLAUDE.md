@@ -17,7 +17,9 @@ descontinuado e o repositório `mestre-moedeiro-desktop` está arquivado)
   `cursos.mundonumista.com.br` (curso) e, até ser desligado, `downloads.mundonumista.com.br` (só redireciona).
 - `stack.yml` espelha o Portainer em 01/11/2026 (sem segredos); a configuração real está no Portainer.
 - Home do projeto (02/11/2026): `site/inicio.html`, aberta em `/` (`map $host` no nginx.conf).
-- Curso (02/11/2026): `site/curso.html` em `cursos.mundonumista.com.br` (mesmo `map $host`; Traefik e DNS com o
+- Curso (02/11/2026): `site/curso.html` em `cursos.mundonumista.com.br`. **Desde a D218 (10/12/2026) o curso mora em
+  `mundonumista.com.br/aprenda/`: `cursos.` redireciona (301) para lá; só `/comunicacao/` e `/termos/` seguem servidos.**
+  Histórico (mesmo `map $host`; Traefik e DNS com o
   nome novo). Data do lançamento: atributo `data-lancamento` no `<body>`; redes vêm de `/comunicacao/redes_sociais.json`.
 - QR das bandeiras (D48, 04/11/2026): `/e/<id>` redireciona (302) para `app.mestremoedeiro.com.br/e/<id>`.
   O endereço está impresso nas bandeiras — nunca remover. Idem `/c/<bt>` (Cédulas do Brasil, D51, 05/11/2026).

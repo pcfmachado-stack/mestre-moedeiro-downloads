@@ -23,7 +23,7 @@ jobs:
           test ! -e site/index.html   # D52: sem página do programa para Windows
           test -s site/inicio.html
           test -s site/curso.html
-          grep -q 'cursos.mundonumista.com.br /curso.html;' nginx.conf
+          grep -q 'cursos.mundonumista.com.br) { return 301 https://mundonumista.com.br/aprenda/; }' nginx.conf   # D218
           grep -q 'https://app.mestremoedeiro.com.br' site/inicio.html
           grep -q 'mestremoedeiro.com.br      /inicio.html;' nginx.conf
           test -s nginx.conf
